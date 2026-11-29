@@ -180,6 +180,7 @@ plugins:
   - herdr-agent-state
   - hermes-session-reset-policy
   - homeassistant
+  - weixin
   disabled: []
 _left_core_installed:
 - homeassistant
@@ -188,3 +189,5 @@ telemetry:
     enabled: false
     send: false
     offer_version: 2
+_default_plugins_installed:
+- weixin
