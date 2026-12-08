@@ -178,6 +178,7 @@ _left_core_scoped:
 plugins:
   enabled:
   - herdr-agent-state
+  - hermes-mobile-app-connector
   - hermes-session-reset-policy
   - homeassistant
   - weixin
@@ -190,4 +191,5 @@ telemetry:
     send: false
     offer_version: 2
 _default_plugins_installed:
+- hermes-mobile-app-connector
 - weixin
