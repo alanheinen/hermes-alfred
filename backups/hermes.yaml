@@ -106,8 +106,7 @@ memory:
   user_char_limit: 1375
   nudge_interval: 10
   flush_min_turns: 6
-delegation:
-  max_iterations: 250
+delegation: {}
 skills:
   creation_nudge_interval: 15
 command_allowlist:
@@ -126,7 +125,7 @@ updates:
   pre_update_backup: false
   backup_keep: 5
   non_interactive_local_changes: stash
-_config_version: 56
+_config_version: 57
 session_reset:
   mode: both
   idle_minutes: 1440
@@ -177,10 +176,12 @@ _left_core_scoped:
 - homeassistant
 plugins:
   enabled:
+  - google
   - herdr-agent-state
   - hermes-mobile-app-connector
   - hermes-session-reset-policy
   - homeassistant
+  - qqbot
   - weixin
   disabled: []
 _left_core_installed:
@@ -191,5 +192,7 @@ telemetry:
     send: false
     offer_version: 2
 _default_plugins_installed:
+- google
 - hermes-mobile-app-connector
+- qqbot
 - weixin
