@@ -125,7 +125,7 @@ updates:
   pre_update_backup: false
   backup_keep: 5
   non_interactive_local_changes: stash
-_config_version: 57
+_config_version: 58
 session_reset:
   mode: both
   idle_minutes: 1440
@@ -196,3 +196,5 @@ _default_plugins_installed:
 - hermes-mobile-app-connector
 - qqbot
 - weixin
+voice:
+  voice_chat_mode: chained
