@@ -95,8 +95,6 @@ display:
   background_process_notifications: concise
 stt:
   enabled: true
-  local:
-    model: base
   openai:
     model: whisper-1
 memory:
@@ -125,7 +123,7 @@ updates:
   pre_update_backup: false
   backup_keep: 5
   non_interactive_local_changes: stash
-_config_version: 61
+_config_version: 69
 session_reset:
   mode: both
   idle_minutes: 1440
